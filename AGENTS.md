@@ -20,7 +20,7 @@ This is a **low-friction GTD system** designed for someone who:
 
 2. **Every project is a single-action list.** No sequential projects. Each project is a flat to-do list for that focus area. Tasks are independent and can be done in any order.
 
-3. **Minimal tag system.** Only three categories: Focus Mode (Deep Work/Shallow), Context (Computer/Phone/Home/Errands/With Others), Special (5min/Transition/Movement). Default = any mode, any context.
+3. **Minimal tag system.** Only three categories: Focus Mode (Deep Work/Attentive/Shallow), Context (Computer/Phone/Home/Errands/With Others), Special (5min/Transition/Movement). Default = any mode, any context.
 
 4. **Movement is integrated, not blocked.** No "exercise 9-10am" blocks. Instead, micro-movements and chores (Popcorn folder) done between tasks.
 
@@ -84,7 +84,7 @@ This is a **low-friction GTD system** designed for someone who:
 - Recurring "check backlog" tasks: Only for projects with external systems (GitHub, Jira)
 
 ### When user asks about tags
-- Focus Mode: Only tag if task requires deep focus OR can be done on autopilot. Default = untagged.
+- Focus Mode: Only tag if the task's energy level is notably different from "could go either way." 🤔 Deep Work for sustained focus/decisions, 🙂 Attentive for needs-care-but-not-deep, 😎 Shallow for autopilot. Default = untagged.
 - Context: Only tag if task requires specific context. Default = any context.
 - Special: ⚡ 5min for quick wins, 🏃 Movement for physical, 🔄 Transition for between-task activities, 📥 Daily Review for recurring backlog checks
 

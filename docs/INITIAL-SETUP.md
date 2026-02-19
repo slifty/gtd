@@ -265,7 +265,8 @@ First, create the three category tags:
 1. Select the **Focus Mode** tag
 2. Press ⌘N to create a child tag
 3. Create:
-   - `🤔 Deep Work` — for tasks requiring focus, no interruptions
+   - `🤔 Deep Work` — for tasks requiring sustained focus, decision-making, no interruptions
+   - `🙂 Attentive` — for tasks needing some care or attention but not a deep ordeal
    - `😎 Shallow` — for tasks you can do when tired or scattered
 
 ### Create Context Tags (nested under Context)
@@ -292,6 +293,7 @@ First, create the three category tags:
 ```
 🏷️ Focus Mode
    🤔 Deep Work
+   🙂 Attentive
    😎 Shallow
 🏷️ Context
    💻 Computer
@@ -775,7 +777,7 @@ Use this checklist to confirm everything is set up correctly.
 
 ### Tags
 
-- [ ] Focus Mode parent tag with 🤔 Deep Work and 😎 Shallow children
+- [ ] Focus Mode parent tag with 🤔 Deep Work, 🙂 Attentive, and 😎 Shallow children
 - [ ] Context parent tag with 5 children (Computer, Phone, Home, Errands, With Others)
 - [ ] Special parent tag with 4 children (5min, Transition, Movement, Daily Review)
 

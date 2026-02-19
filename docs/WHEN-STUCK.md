@@ -151,7 +151,7 @@ Having another person nearby while you work. They don't need to help — just be
 | Energy | Do this |
 |--------|---------|
 | High | 🤔 Deep Work tasks, hard problems |
-| Medium | Normal tasks, flagged items |
+| Medium | 🙂 Attentive tasks, flagged items |
 | Low | 😎 Shallow tasks, admin |
 | None | Rest. Seriously. |
 

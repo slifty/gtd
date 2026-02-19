@@ -53,7 +53,8 @@ Tags should reduce friction, not create it. Every tag is a decision: "Should I t
 ### The tag system
 
 **Focus Mode (optional):**
-- 🤔 Deep Work — requires focus, no interruptions
+- 🤔 Deep Work — requires sustained focus, decision-making, no interruptions
+- 🙂 Attentive — needs some care or attention but not a deep ordeal
 - 😎 Shallow — can do when tired or scattered
 - *No tag = any mode*
 

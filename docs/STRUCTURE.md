@@ -165,7 +165,8 @@ Example structure:
 
 | Tag | When to Use |
 |-----|-------------|
-| 🤔 Deep Work | Task requires focus, no interruptions |
+| 🤔 Deep Work | Task requires sustained focus, decision-making, no interruptions |
+| 🙂 Attentive | Task needs some care or attention but isn't a deep ordeal |
 | 😎 Shallow | Task can be done when tired, scattered, or waiting |
 | *(no tag)* | Any mode — default |
 

@@ -275,6 +275,73 @@ If a project has no external system (lives only in your head/OmniFocus), it does
 
 ---
 
+## Breaking Down Multi-Step Tasks
+
+Sometimes a task has multiple steps. You have three options:
+
+### Option 1: Sequential Subtasks (Recommended)
+
+**Use when:** Steps happen over time, need individual tracking, have a natural order.
+
+Create the parent task, then add subtasks inside it. In the Inspector, set the parent to **Complete when completing last action** and check **Complete actions in order** for sequential behavior.
+
+```
+◯ Set up HomeAssistant
+   ◯ Complete onboarding wizard
+   ◯ Connect integrations (Hue, Ecobee, blinds)
+   ◯ Organize devices into rooms
+   ◯ Create first automation
+```
+
+**Why it works:**
+- Each step is tracked individually
+- Only the current step shows as available
+- Parent task completes when all subtasks done
+- Keeps your project list clean
+
+### Option 2: Checklist in Notes
+
+**Use when:** Steps happen in a single session, just need a reminder of what to do.
+
+```
+◯ Plan Christmas [repeat: yearly, November]
+   Notes:
+   - [ ] Pick gift budget
+   - [ ] Make gift list
+   - [ ] Plan meals
+   - [ ] Send invitations
+```
+
+**Why it works:**
+- Lightweight, no extra tasks
+- Good for routines you know well
+- Checklist resets when task repeats
+
+### Option 3: Separate Tasks
+
+**Use when:** Steps are truly independent, don't need to be grouped.
+
+```
+◯ Close out prior year books [repeat: yearly, January]
+◯ Send tax documents to accountant [repeat: yearly, February]
+◯ Review return from accountant [repeat: yearly, March]
+```
+
+**Why it works:**
+- Each task has its own defer/due dates
+- No parent to manage
+- Good for recurring multi-week processes
+
+### Quick Decision Guide
+
+| Situation | Use |
+|-----------|-----|
+| Multi-step, happens over days/weeks, want tracking | Sequential subtasks |
+| Multi-step, done in one sitting, familiar routine | Checklist in notes |
+| Steps are independent with different timing | Separate tasks |
+
+---
+
 ## Quick Reference: Where Does This Go?
 
 | Type of task | Project |

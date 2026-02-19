@@ -208,6 +208,38 @@ If you have a **distinct, time-bound deliverable with true dependencies**, you c
 
 But start simple. You can always add structure later if you need it.
 
+### Breaking Down Tasks with Sequential Subtasks
+
+When a single task has multiple steps that happen over time, use **sequential subtasks** instead of creating a separate project:
+
+1. Create the parent task (e.g., "Set up HomeAssistant")
+2. With the task selected, press ⌘→ or choose **Organize → Indent** to create subtasks
+3. Add your steps as subtasks
+4. Select the parent task and open Inspector (⌥⌘I)
+5. Under **Action Settings**:
+   - Set **Complete with last action** to automatically complete the parent when done
+   - Check **Complete actions in order** for sequential behavior
+
+```
+◯ Set up HomeAssistant
+   ◯ Complete onboarding wizard
+   ◯ Connect integrations
+   ◯ Organize devices into rooms
+   ◯ Create first automation
+```
+
+**When to use this:**
+- Steps happen over days/weeks (not a single session)
+- You want to track individual step completion
+- Steps have a natural order
+
+**When to use a checklist in notes instead:**
+- Steps happen in one sitting
+- It's a familiar routine you just need a reminder for
+- You don't need to track individual steps
+
+See STRUCTURE.md for more detail on choosing between patterns.
+
 ---
 
 ## 3. Create Tags
@@ -632,6 +664,14 @@ Each Popcorn task should reappear after completion.
    - Daily chores (dishes): **Defer another** `1 day`
    - Every few days (laundry, counters): **Defer another** `2-3 days`
    - Weekly chores (trash): **Weekly** on appropriate day
+
+**Metaphysical tasks:**
+1. Select a Metaphysical task
+2. Open Inspector (⌥⌘I)
+3. Click **Repeat** field
+4. Set interval based on the task:
+   - Mood logging: **Defer another** `4 hours`
+   - Project review: **Defer another** `1 day`
 
 > **Why "defer another"?** After completing "10 pushups," it will become available again in 4 hours rather than immediately. This prevents the same tasks from cluttering your view.
 

@@ -65,6 +65,12 @@ This is a **low-friction GTD system** designed for someone who:
 - Only suggest nested projects for distinct, time-bound deliverables with true sequential dependencies
 - Remind them: OmniFocus is hub, details live elsewhere
 
+### When user has a multi-step task
+- **Sequential subtasks**: Steps happen over days/weeks, need individual tracking, have natural order
+- **Checklist in notes**: Steps done in one session, familiar routine, just need a reminder
+- **Separate tasks**: Steps are independent with different timing (e.g., annual tax tasks)
+- See STRUCTURE.md "Breaking Down Multi-Step Tasks" for details
+
 ### When user seems overwhelmed
 - Point them to WHEN-STUCK.md
 - Suggest Easy Mode perspective (overwhelm recovery)

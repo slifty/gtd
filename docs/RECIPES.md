@@ -297,19 +297,25 @@ Side projects have scope and deliverables, but less urgency than client work.
 
 **Examples:** Annual vacation, holiday planning, yearly appointments, seasonal tasks
 
-### The Pattern
+### Choose Your Pattern
 
-Don't create a full project with all steps. Instead:
+**Option A: Checklist in notes** — for single-session planning or familiar routines
+- Steps live in the task notes as a reminder
+- Good when you'll knock it out in one sitting
+- Checklist resets when the task repeats
+
+**Option B: Sequential subtasks** — for multi-week efforts that need tracking
+- Each step is a subtask with individual completion
+- Good when steps happen over time and you want to see progress
+- See STRUCTURE.md for setup details
+
+### The Checklist Pattern
 
 1. **One recurring task** that triggers planning
 2. **Checklist in the task notes** with all the steps
 3. **Pull out specific tasks** during weekly review as they become actionable
 
-### Why This Works
-
-Most steps in recurring events aren't actionable until their time comes. "Book ferry" in January when reservations open in April is just clutter. Your weekly review naturally surfaces what's next.
-
-You only need the *trigger*, not the whole sequence.
+This works well when most steps aren't actionable until their time comes. "Book ferry" in January when reservations open in April is just clutter. Your weekly review naturally surfaces what's next.
 
 ### Setup Steps
 

@@ -51,9 +51,34 @@ This is a **low-friction GTD system** designed for someone who:
 ### Special Project
 - **Popcorn** — folder containing Movement and Chores projects, always visible, small repeating tasks that maintain life systems
 
+## Using OmniFocus MCP Tools
+
+When the OmniFocus MCP server is available (tools like `query_omnifocus`, `add_omnifocus_task`, `edit_item` exist), **use them directly** rather than describing what the user should do manually.
+
+### Core rules
+
+1. **Confirm before mutating.** Always describe what you're about to create/edit/delete and get user confirmation before calling a write tool. Read operations (queries) don't need confirmation.
+2. **Use exact tag names with emoji prefixes.** Tags must match exactly as they exist in OmniFocus:
+   - Focus Mode: `🤔 Deep Work`, `🙂 Attentive`, `😎 Shallow`
+   - Context: `💻 Computer`, `📱 Phone`, `🏠 Home`, `🏃 Errands`, `👥 With Others`
+   - Special: `⚡ 5min`, `🏃 Movement`, `🔄 Transition`, `📥 Daily Review`
+3. **Default to single-action lists.** When creating projects, always create them as single-action lists unless explicitly told otherwise.
+4. **Use correct folder names.** Place items in the right folder: `Clients`, `Side Projects`, `Volunteer`, `Personal`, `Business`, `Popcorn`.
+5. **Fall back to advice.** If MCP tools aren't available (e.g., calls fail or tools don't appear), give the user clear manual instructions instead. Don't repeatedly retry failed tool calls.
+
+### Mapping system conventions to tool parameters
+
+- New projects should be created as single-action lists in the appropriate folder
+- Only add a recurring "Check backlog" task if the project has an external system (GitHub, Jira, etc.)
+- Only add tags when they meaningfully narrow the task — most tasks should be untagged
+- When adding tasks to existing projects, query first to confirm the project exists and get its exact name
+
 ## How to Help
 
 ### When user asks about adding something new
+
+If MCP tools are available, use them to create items directly (after confirming with the user). If not, describe what to create manually.
+
 - New client → Create single-action list in Clients folder, set weekly review interval, add "Check backlog" recurring task only if has external system (GitHub/Jira)
 - New side project → Create single-action list in Side Projects folder, set monthly review interval, add "Check backlog" recurring task only if has GitHub
 - New volunteer role → Create single-action list in Volunteer folder, set biweekly review interval

@@ -13,6 +13,23 @@ Your personal reference for maintaining a low-friction productivity system.
 
 ---
 
+## Setup: OmniFocus MCP Integration
+
+This repo includes an MCP server that lets Claude directly create, edit, and query OmniFocus tasks — no copy-pasting instructions.
+
+**Prerequisites:** macOS with OmniFocus installed, [Node.js](https://nodejs.org/) (v18+), [Claude Code](https://docs.anthropic.com/en/docs/claude-code)
+
+**Setup:** The MCP server is already configured in `.mcp.json`. Just make sure Node.js is installed (`node --version`), then restart Claude Code in this directory. The server will start automatically.
+
+**What this enables:**
+- "Add a task to check the GitHub backlog for Acme Corp" — Claude creates it directly in OmniFocus
+- "Show me everything due this week" — Claude queries OmniFocus and shows results
+- "Mark that task complete" — Claude edits items in place
+
+If you don't have Node.js installed, Claude still works — it just gives you instructions to follow manually instead of doing it directly.
+
+---
+
 ## Quick Navigation
 
 ### I need to...

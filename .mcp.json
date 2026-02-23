@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "omnifocus": {
+      "command": "npx",
+      "args": ["-y", "omnifocus-mcp"]
+    }
+  }
+}

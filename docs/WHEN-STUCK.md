@@ -70,16 +70,12 @@ Tag some existing tasks with ⚡ 5min:
 
 ### Movement tasks available
 
-- 10 pushups
-- 20 squats
-- 5-minute stretch
-- Walk around the block
+- Do 10 pushups
+- Do 20 squats
+- Do 10 lunges
 - Plank for 60 seconds
-- Standing desk toggle
-- Take stairs
-- Walk during next call
-- 10 lunges each leg
-- Shoulder rolls and neck stretches
+- Stretch for 5 minutes
+- Row for 10 minutes
 
 ### Why it works
 

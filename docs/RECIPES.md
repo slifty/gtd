@@ -10,6 +10,7 @@ Step-by-step procedures for common tasks. Follow these when you need to do somet
 - [End of Day Shutdown](#end-of-day-shutdown)
 - [Weekly Review](#weekly-review)
 - [Catching Up After Missing Reviews](#catching-up-after-missing-reviews)
+- [Reviewing Projects with Claude](#reviewing-projects-with-claude)
 - [Onboarding a New Client](#onboarding-a-new-client)
 - [Onboarding a New Volunteer Role](#onboarding-a-new-volunteer-role)
 - [Adding a New Personal Project](#adding-a-new-personal-project)
@@ -139,6 +140,34 @@ Process them quickly (2-min rule: do it, defer it, or delete it). Don't let inbo
 - Don't add a bunch of new structure "to prevent this"
 
 The goal is momentum, not perfection.
+
+---
+
+## Reviewing Projects with Claude
+
+**Time:** 5-20 minutes
+**When:** Projects are piling up in the Review perspective, or starting a review alone feels like too much
+
+### Steps
+
+1. **Ask Claude:** "Which projects are due for review?"
+   - Claude lists them with their open tasks
+
+2. **Go one project at a time.** For each, answer the usual questions:
+   - Is there a clear next action?
+   - Is this project still relevant?
+   - Should the review interval change?
+
+3. **Say what to change** — Claude confirms, then adds tasks, drops stale ones, or changes the interval
+
+4. **Claude marks the project reviewed** and moves to the next one
+
+5. **Stop whenever you like.** Unreviewed projects stay in the queue for next time.
+
+### Tips
+
+- A big backlog of reviews is normal. Do a few now; the rest will wait.
+- Claude can't change project type or set sub-day repeats — it will tell you what to change by hand.
 
 ---
 

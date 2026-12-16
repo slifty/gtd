@@ -60,18 +60,35 @@ When the OmniFocus MCP server is available (tools like `query_omnifocus`, `add_o
 1. **Confirm before mutating.** Always describe what you're about to create/edit/delete and get user confirmation before calling a write tool. Read operations (queries) don't need confirmation.
 2. **Use exact tag names with emoji prefixes.** Tags must match exactly as they exist in OmniFocus:
    - Focus Mode: `🤔 Deep Work`, `🙂 Attentive`, `😎 Shallow`
-   - Context: `💻 Computer`, `📱 Phone`, `🏠 Home`, `🏃 Errands`, `👥 With Others`
+   - Context: `💻 Computer`, `📱 Phone`, `🏠 Home`, `🚗 Errands`, `👥 With Others`
    - Special: `⚡ 5min`, `🏃 Movement`, `🔄 Transition`, `📥 Daily Review`
-3. **Default to single-action lists.** When creating projects, always create them as single-action lists unless explicitly told otherwise.
+3. **Default to single-action lists.** Every project should be a single-action list unless explicitly told otherwise. The MCP can't set this (see below), so ask the user to do it.
 4. **Use correct folder names.** Place items in the right folder: `Clients`, `Side Projects`, `Volunteer`, `Personal`, `Business`, `Popcorn`.
 5. **Fall back to advice.** If MCP tools aren't available (e.g., calls fail or tools don't appear), give the user clear manual instructions instead. Don't repeatedly retry failed tool calls.
 
 ### Mapping system conventions to tool parameters
 
-- New projects should be created as single-action lists in the appropriate folder
+- New projects: create with `add_project` in the appropriate folder, set the review interval with a follow-up `edit_item` (`newReviewInterval`), then ask the user to set **Project Type → Single Actions** in the Inspector
 - Only add a recurring "Check backlog" task if the project has an external system (GitHub, Jira, etc.)
 - Only add tags when they meaningfully narrow the task — most tasks should be untagged
 - When adding tasks to existing projects, query first to confirm the project exists and get its exact name
+
+### What the MCP can't do
+
+Tell the user what to change by hand instead of attempting these:
+
+- **Project type.** `add_project` makes parallel projects; nothing sets or reads single-action list type.
+- **Review interval at creation.** `add_project` has no review setting; use `edit_item` afterwards.
+- **Repeats under a day.** Repeat units stop at days, so hourly Popcorn repeats (e.g. defer another 4 hours) must be set in the Inspector.
+- **Some custom perspectives.** `get_perspective_view` can return nothing for a perspective that shows tasks in the app (e.g. Pick Tasks). If a perspective comes back empty, reproduce it with `query_omnifocus` filters or ask the user.
+
+### Useful tools for this system
+
+- **`get_perspective_view`** — read Today or Daily Review during morning planning
+- **`query_omnifocus` with `reviewDue: true`** plus **`edit_item` with `markReviewed`** — run project reviews with the user (see RECIPES.md → Reviewing Projects with Claude)
+- **`plannedDate` / `newPlannedDate`** — put a task in Today without flagging or setting a due date
+- **`batch_add_items`** — create a project's initial tasks in one call when onboarding
+- **`edit_item` with `newStatus: "skipped"`** — skip one occurrence of a repeating task without dropping the series
 
 ## How to Help
 
@@ -105,7 +122,7 @@ If MCP tools are available, use them to create items directly (after confirming 
 ### When user asks about reviews
 - Daily: See ROUTINES.md — morning planning (10-15 min), shutdown (5 min)
 - Weekly: See ROUTINES.md and RECIPES.md — full review checklist (30-45 min)
-- Project reviews: Use OmniFocus's built-in Review feature (not recurring tasks)
+- Project reviews: Use OmniFocus's built-in Review feature (not recurring tasks). With the MCP, offer to walk through them — see RECIPES.md → Reviewing Projects with Claude
 - Recurring "check backlog" tasks: Only for projects with external systems (GitHub, Jira)
 
 ### When user asks about tags

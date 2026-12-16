@@ -38,7 +38,7 @@ Step-by-step procedures for common tasks. Follow these when you need to do somet
 
 3. **Open Today perspective** — Scan what's due, flagged, and planned for today
 
-4. **Flag 3-5 tasks** — Be realistic. Ask: "If I only did these, would today be a success?"
+4. **Flag 3-5 tasks** using the Pick Tasks perspective — Be realistic. Ask: "If I only did these, would today be a success?"
    - Consider energy: Is today a Deep Work day or a Shallow day?
    - Consider calendar: How much unblocked time do you have?
 
@@ -162,7 +162,7 @@ The goal is momentum, not perfection.
    - Only if client has GitHub/Jira/external tracker
    - Add task: `Check [Client] backlog`
    - Set repeat: Weekly on Monday (or daily if high-activity client)
-   - Tag: 💻 Computer, ⚡ 5min, 📥 Daily Review
+   - Tag: 💻 Computer, 📥 Daily Review
    - Note: "Check [GitHub/Jira] for new issues. Pull in anything that needs action."
 
 4. **Add any known tasks**
@@ -261,7 +261,7 @@ Side projects have scope and deliverables, but less urgency than client work.
    - Only if the project has a GitHub repo or external tracker
    - Add task: `Check [Project] backlog`
    - Set repeat: Weekly or biweekly
-   - Tag: 💻 Computer, ⚡ 5min, 📥 Daily Review
+   - Tag: 💻 Computer, 📥 Daily Review
    - Note: "Check GitHub for new issues. Pull in anything to work on."
 
    **If the project lives only in your head/OmniFocus:** Skip this step. The built-in Review is enough.
@@ -308,6 +308,12 @@ Side projects have scope and deliverables, but less urgency than client work.
 - Each step is a subtask with individual completion
 - Good when steps happen over time and you want to see progress
 - See STRUCTURE.md for setup details
+
+**Option C: Flagged yearly tasks** — for single actions tied to a date (birthdays, holiday purchases)
+- One task per action, repeating yearly on a fixed schedule
+- Due on the date, deferred about 3 weeks before, and flagged
+- Hidden most of the year, then appears in Today when the defer date arrives
+- Good when there's nothing to plan, just one thing to do in time
 
 ### The Checklist Pattern
 

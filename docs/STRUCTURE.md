@@ -13,6 +13,7 @@ The current structure of your OmniFocus setup. Reference this when you need to r
 📁 Personal       — Life maintenance (health, home, family, hobbies)
 📁 Business       — Bookkeeping and company admin
 📁 Popcorn        — Small repeating tasks that maintain life systems (body, home)
+📁 Parenting      — One project per child: school, activities, care
 ```
 
 ---
@@ -69,7 +70,7 @@ Example structure:
 
 ### Personal
 
-Life maintenance organized by area. Recurring life events (annual trips, holidays) live as recurring tasks with checklists in the notes — not as separate projects.
+Life maintenance organized by area. Recurring life events (birthdays, holidays, annual trips) live as recurring tasks — not as separate projects. See [RECIPES.md → Recurring Life Events](RECIPES.md#recurring-life-events).
 
 | Project | Purpose |
 |---------|---------|
@@ -88,15 +89,17 @@ Example structure:
       ◯ Seasonal wardrobe review [repeat: yearly, April]
       ◯ Drop off dry cleaning
       ◯ Schedule haircut
-      ◯ Weekly Review [flagged, repeat: weekly]
+      ◯ Weekly Review [flagged, repeat: weekly Sunday]
+      ◯ Get to inbox zero [repeat: weekly Sunday]
+      ◯ Review calendar (next 2 weeks) [repeat: weekly Sunday]
    📋 House & Home
       ◯ Schedule HVAC maintenance [repeat: yearly, spring]
       ◯ Fix leaky faucet
       ◯ Get quotes for deck repair
    📋 Family & Friends
+      ◯ Buy [person] a birthday present [flagged, repeat: yearly, defer 3 weeks before]
+      ◯ Figure out Halloween costumes [flagged, repeat: yearly]
       ◯ Plan summer vacation [repeat: yearly, March - checklist in notes]
-      ◯ Plan Halloween [repeat: yearly, September - checklist in notes]
-      ◯ Plan Christmas [repeat: yearly, November - checklist in notes]
       ◯ Book ferry for vacation
       ◯ Schedule family photos
       ◯ Buy birthday gift for friend
@@ -137,25 +140,44 @@ Example structure:
 ```
 📁 Popcorn
    📋 Movement
-      ◯ 10 pushups [repeat: defer 4 hours]
-      ◯ 20 squats [repeat: defer 4 hours]
-      ◯ Walk around the block [repeat: defer 4 hours]
-      ◯ 5-minute stretch [repeat: defer 4 hours]
+      ◯ Do 10 pushups [repeat: defer 4 hours]
+      ◯ Do 20 squats [repeat: defer 4 hours]
+      ◯ Do 10 lunges [repeat: defer 4 hours]
+      ◯ Plank for 60 seconds [repeat: defer 4 hours]
+      ◯ Stretch for 5 minutes [repeat: defer 4 hours]
+      ◯ Row for 10 minutes [repeat: defer 4 hours]
    📋 Chores
+      ◯ Do dishes for 5 minutes [repeat: defer 2 hours]
+      ◯ Clean a room for 10 minutes [repeat: defer 2 hours]
       ◯ Do a load of laundry [repeat: defer 3 days]
-      ◯ Run dishwasher [repeat: defer 1 day]
-      ◯ Take out trash [repeat: weekly]
-      ◯ Wipe kitchen counters [repeat: defer 2 days]
+      ◯ Water the plants [repeat: due every 10 days]
    📋 Metaphysical
       ◯ Review a project [repeat: defer 1 day]
-      ◯ Log mood [repeat: defer 4 hours]
+      ◯ Mood journal [repeat: defer 4 hours]
+      ◯ Drink some water [repeat: defer 2 hours]
 ```
 
 **Key characteristics:**
-- Tasks repeat after completion (defer, not due)
+- Tasks repeat after completion (defer, not due — except things that can't slip, like watering plants)
 - Always available, never mandatory
 - No guilt if skipped — they resurface naturally
 - Done in transitions or when noticed
+- Fixed-day maintenance (trash night, filter cleaning) lives in House & Home, not Chores
+
+### Parenting
+
+One project per child, for school, activities, and care. Recurring checks of school portals or team sites live here as weekly tasks.
+
+Example structure:
+```
+📁 Parenting
+   📋 Child A
+      ◯ Review school portal [repeat: weekly Monday]
+      ◯ Review team website [repeat: weekly Monday]
+   📋 Child B
+```
+
+Parenting is part of Personal Mode. Its tasks also show in Today and Quick Wins when flagged, due, planned, or tagged.
 
 ---
 
@@ -198,6 +220,7 @@ Example structure:
 |-------------|-------|----------|
 | 🟠 **Today** | Due Soon + Flagged + Planned today | Morning planning, daily focus |
 | 🟠 **Daily Review** | 📥 Daily Review tasks | Morning routine, check external systems |
+| **Pick Tasks** | Candidates for today's priorities | Morning planning — choose and flag today's high-priority tasks |
 | 🩷 **Quick Wins** | ⚡ 5min tasks | Limited time, low-commitment progress |
 | 🩷 **Easy Mode** | 😎 Shallow tasks | Overwhelmed, need easiest path forward |
 | 🟢 **Popcorn** | Popcorn folder tasks | Between tasks, quick wins, maintenance |
@@ -207,6 +230,8 @@ Example structure:
 | 🟣 **Side Quests** | Side Projects folder | Passion projects |
 
 **Color taxonomy:** 🟠 Daily workflow · 🟢 Popcorn · 🟣 Life areas · 🩷 Recovery
+
+**Utility views:** Completed, Changed, and All Tasks are for looking back or searching. They aren't part of the daily workflow.
 
 ---
 
@@ -220,7 +245,7 @@ OmniFocus's built-in Focus feature temporarily hides folders app-wide. These are
 |------------|-------|----------|
 | Work Mode | Clients + Business + Popcorn | During work hours, professional obligations |
 | Projects Mode | Volunteer + Side Projects + Popcorn | Dedicated project time (community + passion) |
-| Personal Mode | Personal + Popcorn | Personal life maintenance |
+| Personal Mode | Personal + Parenting + Popcorn | Personal life and family |
 | *(unfocused)* | Everything | Weekly reviews |
 
 ### Narrowing to a Single Project
@@ -244,10 +269,11 @@ Use OmniFocus's built-in Review feature for project health checks. Set review in
 |--------------|-----------------|---------|
 | Clients | Weekly | Active engagement, needs frequent attention |
 | Volunteer | Biweekly | Community commitments |
-| Side Projects (active) | Monthly | Passion projects, less urgency |
+| Side Projects (active) | Monthly (weekly when busy) | Passion projects, less urgency |
 | Side Projects (dormant) | 3 months | Keep on radar without clutter |
 | Personal | Monthly | Life maintenance |
 | Business | Monthly | Bookkeeping cycles |
+| Parenting | Weekly | School and activities move fast |
 
 **What to ask during Review:**
 - Does this project have a clear next action?
@@ -264,7 +290,7 @@ Recurring tasks are for **syncing with external systems**, not project health (t
 |-----------|-----------|-------------|
 | Check [Client] backlog | Weekly (Monday) | Clients with GitHub/Jira — pull in new work |
 | Check [Side Project] backlog | Weekly or biweekly | Side projects with GitHub — pull in new issues |
-| Weekly Review | Weekly (Sunday) | Always — system maintenance |
+| Weekly Review (3 tasks) | Weekly (Sunday) | Always — system maintenance |
 | Popcorn (Movement) | 4 hours after completion | Always — keep movement options available |
 | Popcorn (Chores) | Varies (1-7 days) | Always — household maintenance rhythms |
 
@@ -364,4 +390,6 @@ Create the parent task, then add subtasks inside it. In the Inspector, set the p
 | Bookkeeping (business) | Relevant business project |
 | Physical exercise | Popcorn → Movement |
 | Household chore (laundry, dishes, etc.) | Popcorn → Chores |
+| Fixed-day home maintenance (trash, filters) | House & Home |
+| Child's school, activities, care | Parenting → that child's project |
 | Meeting follow-up | Project related to meeting topic |

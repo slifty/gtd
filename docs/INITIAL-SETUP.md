@@ -117,6 +117,11 @@ Projects live inside folders. You'll also create one special top-level project.
 
 **Naming guidance:** `Company Name (Books)` to distinguish from creative/project work
 
+### Parenting Folder
+
+1. Create a **Parenting** folder
+2. Create one project per child, each set to **Single Actions**
+
 ### Popcorn Folder
 
 This folder contains small repeating tasks that maintain life systems — "XP" that accumulates.
@@ -164,6 +169,8 @@ All projects should be **single-action lists** (not sequential):
    📋 Movement ⟲
    📋 Chores ⟲
    📋 Metaphysical ⟲
+📁 Parenting
+   📋 [One per child] ⟲
 📥 Inbox
 ```
 
@@ -526,16 +533,12 @@ Add these tasks to the **Movement** project (inside Popcorn folder). For each ta
 
 | Task | Note |
 |------|------|
-| 10 pushups | Any style—wall, knee, or standard |
-| 20 squats | Bodyweight, go at your own pace |
-| 5-minute stretch | Focus on neck, shoulders, and back |
-| Walk around the block | Fresh air break |
+| Do 10 pushups | Any style—wall, knee, or standard |
+| Do 20 squats | Bodyweight, go at your own pace |
+| Do 10 lunges | Hold onto something if needed |
 | Plank for 60 seconds | Or as long as comfortable |
-| Standing desk toggle (15 min) | Switch position |
-| Take stairs | Next time you need to go up/down |
-| Walk during next call | If the call doesn't require screen |
-| 10 lunges each leg | Hold onto something if needed |
-| Shoulder rolls and neck stretches | Release tension |
+| Stretch for 5 minutes | Focus on neck, shoulders, and back |
+| Row for 10 minutes | Or any other cardio you have handy |
 
 **To add tags to a task:**
 1. Select the task
@@ -548,13 +551,12 @@ Add these tasks to the **Chores** project (inside Popcorn folder). Tag with `⚡
 
 | Task | Repeat Interval | Note |
 |------|-----------------|------|
-| Do a load of laundry | Defer 2-3 days | Wash, dry, fold cycle |
-| Run dishwasher | Defer 1 day | Or hand wash dishes |
-| Take out trash | Weekly (trash day) | Include recycling |
-| Wipe kitchen counters | Defer 2 days | Quick wipe down |
-| Clean bathroom | Weekly | Quick clean, not deep clean |
-| Water plants | Defer 3-7 days | Depends on plants |
-| Vacuum/sweep main areas | Weekly | High traffic areas |
+| Do dishes for 5 minutes | Defer 2 hours | Timed — stop after 5 minutes |
+| Clean a room for 10 minutes | Defer 2 hours | Timed — any room |
+| Do a load of laundry | Defer 3 days | Wash, dry, fold cycle |
+| Water plants | Due every 10 days | Due, not defer — plants can't wait |
+
+Fixed-day chores (trash night, filter cleaning) go in **House & Home** as repeating tasks instead.
 
 **Customize this list** based on what you actually need reminders for. If you never forget something, don't track it.
 
@@ -564,33 +566,23 @@ Add these tasks to the **Metaphysical** project (inside Popcorn folder).
 
 | Task | Repeat Interval | Note |
 |------|-----------------|------|
-| Log mood | Defer 4 hours | Quick check-in: how are you feeling? |
+| Mood journal | Defer 4 hours | Quick check-in: how are you feeling? |
 | Review a project | Defer 1 day | Open Review perspective, review 1-3 projects |
+| Drink some water | Defer 2 hours | Hydration nudge |
 
 **Customize this list** with other self-awareness or system maintenance habits that work for you.
 
-### Weekly Review Task
+### Weekly Review Tasks
 
-Add to **Self Care** project:
+Add three tasks to the **Self Care** project, each repeating weekly on Sunday:
 
-- **Task name**: `Weekly Review`
-- **Flag it**: Yes (click the flag icon)
-- **Tag**: `🤔 Deep Work`
-- **Note**:
-  ```
-  Weekly review checklist:
+| Task | Tag | Flagged |
+|------|-----|---------|
+| Get to inbox zero | 🤔 Deep Work | No |
+| Review calendar (next 2 weeks) | 🙂 Attentive | No |
+| Weekly Review | 🤔 Deep Work | Yes |
 
-  1. Get inbox to zero
-  2. Review each project:
-     - Is there a clear next action?
-     - Is this project still relevant?
-     - Any deadlines approaching?
-  3. Review calendar—next 2 weeks
-  5. Review Popcorn tasks—still the right options?
-  6. Celebrate completions!
-
-  Keep it short—better to do 20 min than skip 60 min.
-  ```
+**Weekly Review** covers the rest: review projects in the Review perspective, check Popcorn is still the right options, and celebrate completions. Separate tasks let you do each piece on its own instead of all at once.
 
 ### External System Sync Tasks (Only If Needed)
 
@@ -603,7 +595,7 @@ Only add these for projects with external systems (GitHub, Jira, etc.):
 | Projects without external systems | — | No task needed |
 
 **For each task:**
-- Tag with: 💻 Computer, ⚡ 5min, 📥 Daily Review
+- Tag with: 💻 Computer, 📥 Daily Review
 - Note: "Check [system] for new issues. Pull in anything that needs action."
 
 The 📥 Daily Review tag ensures these tasks appear in your Daily Review perspective each morning.
@@ -632,6 +624,7 @@ OmniFocus has a built-in Review feature for project health checks. Set review in
 | Personal (Self Care, Home, Family & Friends) | Every 1 month |
 | Business | Every 1 month |
 | Popcorn (Movement, Chores) | Every 1 month |
+| Parenting | Every 1 week |
 
 ### Using the Review Perspective
 
@@ -663,9 +656,9 @@ Each Popcorn task should reappear after completion.
 2. Open Inspector (⌥⌘I)
 3. Click **Repeat** field
 4. Set interval based on the chore:
-   - Daily chores (dishes): **Defer another** `1 day`
-   - Every few days (laundry, counters): **Defer another** `2-3 days`
-   - Weekly chores (trash): **Weekly** on appropriate day
+   - Timed chores (dishes, clean a room): **Defer another** `2 hours`
+   - Every few days (laundry): **Defer another** `3 days`
+   - Plants: **Repeat every** `10 days` from the due date
 
 **Metaphysical tasks:**
 1. Select a Metaphysical task
@@ -674,12 +667,13 @@ Each Popcorn task should reappear after completion.
 4. Set interval based on the task:
    - Mood logging: **Defer another** `4 hours`
    - Project review: **Defer another** `1 day`
+   - Drinking water: **Defer another** `2 hours`
 
 > **Why "defer another"?** After completing "10 pushups," it will become available again in 4 hours rather than immediately. This prevents the same tasks from cluttering your view.
 
 ### Weekly Review Repeat Rule
 
-1. Select the Weekly Review task
+1. Select each of the three weekly review tasks
 2. Open Inspector
 3. Set **Repeat**: **Weekly** on **Sunday**
 4. Set **Due**: Next Sunday (pick a time, like 6:00 PM)
@@ -726,6 +720,7 @@ Focus modes use OmniFocus's built-in Focus feature to temporarily hide folders a
 1. Go to **View** menu > **Focus**
 2. Check only:
    - **Personal** folder
+   - **Parenting** folder
    - **Popcorn** folder
 3. Save as `Personal Mode`
 
@@ -799,7 +794,7 @@ Use this checklist to confirm everything is set up correctly.
 - [ ] Chores tasks exist with appropriate repeat intervals
 - [ ] Metaphysical tasks exist (mood logging, project review)
 - [ ] All Popcorn tasks repeat after completion
-- [ ] Weekly Review task is flagged and repeats weekly
+- [ ] The three weekly review tasks repeat weekly; Weekly Review is flagged
 - [ ] Each client has a backlog review task that repeats weekly
 
 ### Calendar

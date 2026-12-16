@@ -36,10 +36,12 @@ This is a **low-friction GTD system** designed for someone who:
 - **Volunteer** — elected/appointed roles, community involvement
 - **Personal** — life maintenance (health, home, family, hobbies)
 - **Business** — bookkeeping and company admin
+- **Parenting** — one project per child (school, activities, care)
 
 ### Key Perspectives
 - **Today** — due soon + flagged + planned today (intentional daily commitments)
 - **Daily Review** — 📥 Daily Review tasks (morning routine, check external systems)
+- **Pick Tasks** — choose and flag today's high-priority tasks during morning planning
 - **Quick Wins** — ⚡ 5min tasks (low-commitment productivity)
 - **Easy Mode** — 😎 Shallow tasks (overwhelm recovery)
 - **Popcorn** — Movement and Chores tasks from the Popcorn folder
@@ -47,6 +49,7 @@ This is a **low-friction GTD system** designed for someone who:
 - **Volunteer** — Volunteer (community commitments)
 - **Personal** — Personal (life maintenance)
 - **Side Quests** — Side Projects (passion projects)
+- **Completed / Changed / All Tasks** — utility views for looking back or searching
 
 ### Special Project
 - **Popcorn** — folder containing Movement and Chores projects, always visible, small repeating tasks that maintain life systems
@@ -63,7 +66,7 @@ When the OmniFocus MCP server is available (tools like `query_omnifocus`, `add_o
    - Context: `💻 Computer`, `📱 Phone`, `🏠 Home`, `🏃 Errands`, `👥 With Others`
    - Special: `⚡ 5min`, `🏃 Movement`, `🔄 Transition`, `📥 Daily Review`
 3. **Default to single-action lists.** When creating projects, always create them as single-action lists unless explicitly told otherwise.
-4. **Use correct folder names.** Place items in the right folder: `Clients`, `Side Projects`, `Volunteer`, `Personal`, `Business`, `Popcorn`.
+4. **Use correct folder names.** Place items in the right folder: `Clients`, `Side Projects`, `Volunteer`, `Personal`, `Business`, `Popcorn`, `Parenting`.
 5. **Fall back to advice.** If MCP tools aren't available (e.g., calls fail or tools don't appear), give the user clear manual instructions instead. Don't repeatedly retry failed tool calls.
 
 ### Mapping system conventions to tool parameters

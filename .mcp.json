@@ -2,7 +2,7 @@
   "mcpServers": {
     "omnifocus": {
       "command": "npx",
-      "args": ["-y", "omnifocus-mcp"]
+      "args": ["-y", "omnifocus-mcp@1.17.1"]
     }
   }
 }

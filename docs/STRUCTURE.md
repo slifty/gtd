@@ -54,11 +54,11 @@ Example structure:
 ```
 📁 Side Projects
    📋 TV Kitchen
-      ◯ Review TV Kitchen backlog [repeat: weekly]
+      ◯ Check TV Kitchen backlog [repeat: weekly]
       ◯ Implement pipeline caching
       ◯ Write README documentation
    📋 Personal Website
-      ◯ Review website backlog [repeat: weekly]
+      ◯ Check website backlog [repeat: weekly]
       ◯ Add blog section
       ◯ Fix mobile nav
    📋 Open Source Contrib

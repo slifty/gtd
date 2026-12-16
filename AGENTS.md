@@ -20,7 +20,7 @@ This is a **low-friction GTD system** designed for someone who:
 
 2. **Every project is a single-action list.** No sequential projects. Each project is a flat to-do list for that focus area. Tasks are independent and can be done in any order.
 
-3. **Minimal tag system.** Only three categories: Focus Mode (Deep Work/Attentive/Shallow), Context (Computer/Phone/Home/Errands/With Others), Special (5min/Transition/Movement). Default = any mode, any context.
+3. **Minimal tag system.** Only three categories: Focus Mode (Deep Work/Attentive/Shallow), Context (Computer/Phone/Home/Errands/With Others), Special (5min/Transition/Movement/Daily Review). Default = any mode, any context.
 
 4. **Movement is integrated, not blocked.** No "exercise 9-10am" blocks. Instead, micro-movements and chores (Popcorn folder) done between tasks.
 
@@ -42,14 +42,14 @@ This is a **low-friction GTD system** designed for someone who:
 - **Daily Review** — 📥 Daily Review tasks (morning routine, check external systems)
 - **Quick Wins** — ⚡ 5min tasks (low-commitment productivity)
 - **Easy Mode** — 😎 Shallow tasks (overwhelm recovery)
-- **Popcorn** — Movement and Chores tasks from the Popcorn folder
+- **Popcorn** — Movement, Chores, and Metaphysical tasks from the Popcorn folder
 - **Work** — Clients + Business (professional obligations)
 - **Volunteer** — Volunteer (community commitments)
 - **Personal** — Personal (life maintenance)
 - **Side Quests** — Side Projects (passion projects)
 
 ### Special Project
-- **Popcorn** — folder containing Movement and Chores projects, always visible, small repeating tasks that maintain life systems
+- **Popcorn** — folder containing Movement, Chores, and Metaphysical projects, always visible, small repeating tasks that maintain life systems
 
 ## Using OmniFocus MCP Tools
 
@@ -121,7 +121,7 @@ If MCP tools are available, use them to create items directly (after confirming 
 ## File Structure
 
 ```
-omnifocus/
+gtd/
 ├── README.md                  # Navigation hub, entry point
 ├── AGENTS.md                  # This file — instructions for AI assistants
 └── docs/

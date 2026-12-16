@@ -23,7 +23,7 @@ OmniFocus holds **next actions** — the things you need to do to move work forw
 
 **Don't track project progress in OmniFocus.** That's what GitHub/Jira is for. OmniFocus tracks *your* next actions.
 
-**Do use OmniFocus to ensure nothing falls through cracks.** Recurring "Review [Client] backlog" tasks pull you back to external systems regularly.
+**Do use OmniFocus to ensure nothing falls through cracks.** Recurring "Check [Client] backlog" tasks pull you back to external systems regularly.
 
 ---
 
@@ -66,6 +66,7 @@ Tags should reduce friction, not create it. Every tag is a decision: "Should I t
 - ⚡ 5min — quick wins for overwhelm moments
 - 🔄 Transition — tasks for between work blocks
 - 🏃 Movement — physical micro-tasks
+- 📥 Daily Review — recurring checks of external systems
 
 ### How to decide
 
@@ -246,5 +247,5 @@ The Popcorn folder (Movement + Chores) contains small repeating tasks that maint
 ### Why separate creative projects from business bookkeeping?
 Different mental modes. Creative work and bookkeeping don't belong in the same list. You won't accidentally see "reconcile Q4 expenses" when you're trying to brainstorm project ideas. If you do creative work for an entity you also do books for, keep them in separate projects (one in Personal/Creative, one in Business).
 
-### Why recurring "Review [Client] backlog" tasks?
+### Why recurring "Check [Client] backlog" tasks?
 They pull you back to external systems (GitHub, Jira) on a schedule. Without them, it's easy to forget to check, and tasks fall through cracks.

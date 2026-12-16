@@ -94,11 +94,11 @@ Process them quickly (2-min rule: do it, defer it, or delete it). Don't let inbo
    - Any prep tasks to add?
    - Any conflicts to resolve?
 
-6. **Review Popcorn**
+5. **Review Popcorn**
    - Are these still the right options?
    - Add or remove as needed
 
-7. **Celebrate completions**
+6. **Celebrate completions**
    - Look at what you accomplished
    - Acknowledge progress
 
@@ -275,7 +275,7 @@ Side projects have scope and deliverables, but less urgency than client work.
 
 ```
 📋 TV Kitchen [review: monthly]
-   ◯ Check TV Kitchen GitHub [repeat: weekly] ← has external system
+   ◯ Check TV Kitchen backlog [repeat: weekly] ← has external system
    ◯ Implement pipeline caching
    ◯ Write README documentation
 ```
@@ -552,11 +552,7 @@ Task: `Fix auth special chars bug (GH #142)` in relevant client project
    - Option B: Mark as "Dropped" (engagement ended early)
    - Option C: Put "On Hold" (might resume later)
 
-4. **Update STRUCTURE.md**
-   - Remove from active clients list
-   - Note in a "Former Clients" section if you want history
+4. **Remove from recurring tasks**
+   - Delete the "Check [Client] backlog" task
 
-5. **Remove from recurring tasks**
-   - Delete the "Review [Client] backlog" task
-
-6. **Celebrate** — Another engagement completed!
+5. **Celebrate** — Another engagement completed!

@@ -52,8 +52,8 @@ Your daily and weekly rhythms. These are habits, not rules — missing one isn't
    - Still relevant?
    - Deadlines approaching?
 3. Review calendar (next 2 weeks)
-5. Review Popcorn tasks
-6. Celebrate completions
+4. Review Popcorn tasks
+5. Celebrate completions
 
 **Key question:** "Do I trust this system contains everything I need to do?"
 

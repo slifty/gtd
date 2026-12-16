@@ -25,7 +25,7 @@ One-time setup instructions for your productivity system.
 
 ## 1. Create Folders
 
-Folders organize your projects into life areas. Create five top-level folders.
+Folders organize your projects into life areas. Create the five life-area folders here; the Popcorn folder comes in step 2.
 
 ### Steps
 
@@ -256,7 +256,7 @@ Tags add context to tasks. You'll create a minimal set organized into three cate
 First, create the three category tags:
 
 1. Click **New Tag** button (or press ⌘N)
-2. Create: `Focus Mode`
+2. Create: `🔎 Focus Mode`
 3. Create: `Context`
 4. Create: `Special`
 
@@ -291,7 +291,7 @@ First, create the three category tags:
 ### Result
 
 ```
-🏷️ Focus Mode
+🏷️ 🔎 Focus Mode
    🤔 Deep Work
    🙂 Attentive
    😎 Shallow
@@ -686,7 +686,7 @@ Each Popcorn task should reappear after completion.
 
 ### Client Backlog Review Repeat Rules
 
-For each client review task:
+For each "Check [Client] backlog" task:
 
 1. Select the task
 2. Open Inspector
@@ -766,7 +766,7 @@ Use this checklist to confirm everything is set up correctly.
 
 ### Structure
 
-- [ ] 5 folders exist: Clients, Side Projects, Volunteer, Personal, Business
+- [ ] Life-area folders exist: Clients, Side Projects, Volunteer, Personal, Business
 - [ ] Client projects exist inside Clients folder (one per client)
 - [ ] Side projects exist inside Side Projects folder (one per project)
 - [ ] Volunteer projects exist inside Volunteer folder (one per role)
@@ -777,7 +777,7 @@ Use this checklist to confirm everything is set up correctly.
 
 ### Tags
 
-- [ ] Focus Mode parent tag with 🤔 Deep Work, 🙂 Attentive, and 😎 Shallow children
+- [ ] 🔎 Focus Mode parent tag with 🤔 Deep Work, 🙂 Attentive, and 😎 Shallow children
 - [ ] Context parent tag with 5 children (Computer, Phone, Home, Errands, With Others)
 - [ ] Special parent tag with 4 children (5min, Transition, Movement, Daily Review)
 
@@ -800,7 +800,7 @@ Use this checklist to confirm everything is set up correctly.
 - [ ] Metaphysical tasks exist (mood logging, project review)
 - [ ] All Popcorn tasks repeat after completion
 - [ ] Weekly Review task is flagged and repeats weekly
-- [ ] Each client has a backlog review task that repeats weekly
+- [ ] Each client with an external tracker has a "Check [Client] backlog" task that repeats weekly
 
 ### Calendar
 
@@ -815,9 +815,10 @@ Once setup is complete, here's your daily workflow:
 
 ### Morning (10-15 min)
 1. Check calendar
-2. Open **Today** perspective
-3. Flag 3-5 tasks
-4. Glance at **Popcorn**
+2. Open **Daily Review** and check external systems
+3. Open **Today** perspective
+4. Flag 3-5 tasks
+5. Glance at **Popcorn**
 
 ### During the Day
 - **Short on time?** → Open **Quick Wins**, knock out something small
